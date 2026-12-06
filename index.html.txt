@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hussien El-Gammal — Product Owner &amp; Business Developer | Mobile Developer</title>
+<meta name="description" content="Product Owner and Business Developer, most recently at Allin1 Group ADV and now available for new roles. Former iOS and Android developer with a technical product mindset.">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#14181f;--muted:#5a6472;--line:#d9dde3;--accent:#0b5fd8;--tag:#e6eefb;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151a;--surface:#1a1f26;--ink:#e8ebf0;--muted:#9aa4b2;--line:#2c333d;--accent:#6aa5ff;--tag:#1f2b40;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151a;--surface:#1a1f26;--ink:#e8ebf0;--muted:#9aa4b2;--line:#2c333d;--accent:#6aa5ff;--tag:#1f2b40;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:18px;height:56px;overflow-x:auto}
+header.top strong{white-space:nowrap}
+nav{display:flex;gap:16px;margin-left:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+button.theme{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+.role{font-size:1.2rem;color:var(--muted);margin:0 0 22px}
+.hero p.lead{max-width:62ch;margin:0 0 24px}
+.facts{display:grid;gap:6px;margin:0 0 24px;padding:0;list-style:none}
+.facts b{display:inline-block;min-width:110px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.btns a{padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);text-decoration:none;font-size:15px}
+.btns a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.stack{color:var(--muted);font-size:15px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin:0 0 8px;line-height:1.2}
+.sub{color:var(--muted);max-width:62ch;margin:0 0 28px}
+.ticket{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;margin-bottom:22px}
+.ticket header{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-bottom:14px}
+.id{font-weight:700;color:var(--accent)}
+.ticket h3{margin:0;font-size:1.15rem}
+.org{color:var(--muted)}
+.status{margin-left:auto;font-size:13px;background:var(--tag);color:var(--accent);padding:2px 10px;border-radius:99px;white-space:nowrap}
+.ticket dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:10px 16px}
+.ticket dt{font-weight:600}
+.ticket dd{margin:0}
+.angle{margin:16px 0 0;padding-top:14px;border-top:1px dashed var(--line)}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.apps div{border:1px solid var(--line);border-radius:6px;padding:14px;background:var(--bg)}
+.apps h4{margin:0 0 2px}
+.apps small{color:var(--muted)}
+.apps p{margin:6px 0 8px;font-size:15px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.why h3{margin:0 0 4px;font-size:1.05rem}
+.why p{margin:0;color:var(--muted);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.tags li{background:var(--tag);color:var(--ink);border-radius:99px;padding:3px 12px;font-size:14px}
+h4.group{margin:0 0 10px}
+.bg h3{margin:0;font-size:1.1rem}
+.bg p{margin:2px 0 18px}
+.bg .meta{color:var(--muted);font-size:15px}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer h2{color:var(--ink)}
+footer ul{list-style:none;padding:0;margin:16px 0}
+footer li{margin:4px 0}
+.tl{list-style:none;display:flex;padding:0;margin:22px 0 0}
+.tl li{flex:1;position:relative;padding:18px 12px 0 0;border-top:3px solid var(--line)}
+.tl li::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+.tl li.now{border-top-color:var(--accent)}
+.tl li.now::before{background:var(--accent)}
+.tl time{display:block;font-size:13px;color:var(--muted)}
+.tl b{display:block;line-height:1.3}
+.tl span{font-size:14px;color:var(--muted)}
+.cap{font-size:14px;color:var(--muted);margin:18px 0 0}
+.flow{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:8px 0 0}
+.flow li{flex:1 1 110px;position:relative;background:var(--tag);border-radius:6px;padding:9px 10px;text-align:center;font-size:14px}
+.flow li:not(:last-child)::after{content:"\203A";position:absolute;right:-11px;top:50%;transform:translateY(-52%);color:var(--accent);font-weight:700;font-size:18px}
+.team{text-align:center;margin:22px 0 0}
+.po{display:inline-block;background:var(--accent);color:#fff;padding:8px 16px;border-radius:6px;font-size:15px}
+.reports{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px;position:relative}
+.reports::before{content:"";position:absolute;top:-16px;left:50%;height:16px;border-left:2px solid var(--line)}
+.reports span{border:2px solid var(--line);border-radius:6px;padding:6px 14px;font-size:14px;background:var(--bg)}
+.ic{width:28px;height:28px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block;margin-bottom:8px}
+@media (max-width:620px){.tl{flex-direction:column}.tl li{border-top:0;border-left:3px solid var(--line);padding:0 0 20px 20px}.tl li::before{top:2px;left:-9px}}
+@media (max-width:620px){.ticket dl{grid-template-columns:1fr;gap:2px}.ticket dd{margin-bottom:10px}.status{margin-left:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<strong>HEG Portfolio</strong>
+<nav aria-label="Sections"><a href="#path">Path</a><a href="#work">Work</a><a href="#approach">Approach</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button>
+</div></header>
+
+<main class="wrap">
+<div class="hero" id="top">
+<h1>Hussien El-Gammal</h1>
+<p class="role">Product Owner &amp; Business Developer · Mobile Developer</p>
+<p class="lead">I started out shipping iOS and Android apps. Until December 2026 I owned the product and business side of an advertising agency, Allin1 Group ADV: building the team, turning client briefs into clear specs and quotations, and designing the internal systems that kept the work moving.</p>
+<ul class="facts">
+<li><b>Currently:</b> Independent, available immediately</li>
+<li><b>Open to:</b> Product Owner and Business Development roles</li>
+<li><b>Based in:</b> Maadi, Cairo</li>
+<li><b>Worked in:</b> Egypt and the UAE (Dubai)</li>
+<li><b>Languages:</b> Arabic (native), English (fluent)</li>
+</ul>
+<div class="btns">
+<a class="primary" href="Hussien_ElGammal_CV_Updated.pdf">Download CV</a>
+<a href="https://www.linkedin.com/in/hussien-el-gammal-0a5aa9241/">LinkedIn</a>
+<a href="https://github.com/hussienelgammal">GitHub</a>
+</div>
+<p class="stack">Engineering background: Swift, Kotlin, Flutter, HTML/CSS/JS, PHP, Node.js, MySQL</p>
+</div>
+
+<section id="path">
+<h2>The path so far</h2>
+<p class="sub">From teaching code, to testing and building it, to owning what gets built and sold.</p>
+<ol class="tl">
+<li><time>2019 – 2021</time><b>Teaching Assistant</b><span>IGCSE Computer Science</span></li>
+<li><time>Sep – Nov 2021</time><b>IT Intern</b><span>Egyptian banking institution</span></li>
+<li><time>Dec 2024 – Feb 2025</time><b>Mobile Developer</b><span>Irtqaa, 2 live App Store apps</span></li>
+<li><time>Aug – Nov 2025</time><b>Web &amp; Mobile Developer</b><span>Geovani Chocolate, Dubai</span></li>
+<li><time>Nov 2025 – Jan 2026</time><b>Personal Banker</b><span>Loans &amp; credit cards, Dubai</span></li>
+<li><time>Nov 2025 – now</time><b>Social Media Specialist</b><span>Homes Real Estate</span></li>
+<li><time>Aug – Dec 2026</time><b>Product Owner &amp; Business Developer</b><span>Allin1 Group ADV</span></li>
+</ol>
+</section>
+
+<section id="work">
+<h2>Selected work, written as backlog tickets</h2>
+<p class="sub">Each role starts with a problem and ends with an outcome, because that is how I think about product work.</p>
+
+<article class="ticket">
+<header><span class="id">HEG-04</span><h3>Product Owner &amp; Business Developer</h3><span class="org">Allin1 Group ADV</span><span class="status">Completed · Aug – Dec 2026</span></header>
+<dl>
+<dt>Problem</dt><dd>An agency selling events, banners, billboards, signage and exhibition booths needed a team and a repeatable way to turn client requests into briefs, quotations and finished work.</dd>
+<dt>Discovery</dt><dd>Mapped how a request moves from client to quotation to designer to delivery. Ran market and competitor research to see where direct competitors in Egypt are strong and where they are weak.</dd>
+<dt>Decision</dt><dd>Standardised designer briefs and itemised quotations, wrote reusable outreach for exhibition booth sales, and chose which roles to hire first: 2D designers, a 3D designer, and sales and social media specialists.</dd>
+<dt>Execution</dt><dd>Designed the hiring campaign (recruitment video script, LinkedIn job posts) and onboarded the new team. Designed an internal CRM and project workspace, SignFlow-CRM, with flow diagram, user scenarios, ERD, role-based access, customer progress pages and supplier notifications. Planned growth content: a portfolio website, a TikTok content calendar and tradeshow-focused carousels.</dd>
+<dt>Outcome</dt><dd>A hired and working team across design, 3D, sales and social media. A CRM specified from user scenarios through to the data model, with the backend planned in Node.js and MySQL. Client work ran from brief to quotation in a consistent format.</dd>
+</dl>
+<p class="cap">How a client request moves through the agency</p>
+<ol class="flow"><li>Client brief</li><li>Itemised quotation</li><li>Designer brief</li><li>2D / 3D design</li><li>Delivery</li></ol>
+<div class="team"><p class="cap" style="margin:0 0 10px">The team I hired</p><div class="po">Product Owner &amp; Business Developer</div><div class="reports"><span>2D graphic designers</span><span>3D designer</span><span>Sales &amp; social media</span></div></div>
+<p class="angle"><b>Product angle</b> Every quotation and pitch tested whether what we built was something a client would pay for. The CRM turned that feedback loop into a system instead of a habit.</p>
+</article>
+
+<article class="ticket">
+<header><span class="id">HEG-01</span><h3>Mobile Developer</h3><span class="org">Irtqaa Freelance Startup</span><span class="status">Shipped · Dec 2024 – Feb 2025</span></header>
+<dl>
+<dt>Problem</dt><dd>A lean startup team needed working iOS and Android apps built fast from designer wireframes, with no room for a slow build-test loop.</dd>
+<dt>Discovery</dt><dd>Read the wireframes closely and raised anything that would behave differently across Swift and Kotlin early, instead of finding out mid-sprint.</dd>
+<dt>Decision</dt><dd>Chose where adaptive layouts needed real platform-specific work and where a shared approach was good enough for the timeline.</dd>
+<dt>Execution</dt><dd>Built and tested production-ready features on both platforms, working daily with designers and a project manager in an agile setup.</dd>
+<dt>Outcome</dt><dd>Delivered production builds on schedule, debugged across devices before release, and contributed to apps now live on the App Store.</dd>
+</dl>
+<div class="apps">
+<div><h4>Launderland</h4><small>iOS / iPadOS · Lifestyle</small><p>Pickup and delivery flows for an on-demand laundry service.</p><a href="https://apps.apple.com/au/app/launderland/id1638614661">View on App Store</a></div>
+<div><h4>Mynt Hospitality</h4><small>iPhone · Lifestyle</small><p>Browse residential units, send rent requests and comment on units.</p><a href="https://apps.apple.com/us/app/mynt-hospitality/id6752905504">View on App Store</a></div>
+</div>
+<p class="angle"><b>Product angle</b> Because I was building it, I could tell the PM in real time whether a UI idea was a half-day change or a multi-day one, which shaped what made the sprint.</p>
+</article>
+
+<article class="ticket">
+<header><span class="id">HEG-02</span><h3>IT Internship Trainee</h3><span class="org">Egyptian Banking Institution</span><span class="status">Shipped · Sep – Nov 2021</span></header>
+<dl>
+<dt>Problem</dt><dd>Internal banking workflows had unreported inefficiencies, and staff kept hitting the same friction points with no structured way to flag them.</dd>
+<dt>Discovery</dt><dd>Ran functional and regression testing on live systems and talked directly with banking staff to see where workflows broke down.</dd>
+<dt>Decision</dt><dd>Judged which bugs and inefficiencies to escalate first, based on how much they slowed staff down.</dd>
+<dt>Execution</dt><dd>Wrote structured bug reports, proposed workflow improvements and gave end users direct technical support.</dd>
+<dt>Outcome</dt><dd>Clearer bug visibility for the dev team and smoother day-to-day workflows for staff.</dd>
+</dl>
+<p class="angle"><b>Product angle</b> My first practice at turning "this is annoying" into a structured, prioritised item someone can act on.</p>
+</article>
+
+<article class="ticket">
+<header><span class="id">HEG-03</span><h3>Social Media Specialist</h3><span class="org">Homes Real Estate</span><span class="status">In progress · Nov 2025 – Present</span></header>
+<dl>
+<dt>Problem</dt><dd>Audience engagement needed to grow in a crowded real estate market, where content that "feels right" was not moving the numbers.</dd>
+<dt>Discovery</dt><dd>Monitor analytics dashboards continuously to see which content and campaigns actually perform.</dd>
+<dt>Decision</dt><dd>Adjust the posting strategy and content pipeline based on data rather than instinct.</dd>
+<dt>Execution</dt><dd>Manage the digital content pipeline end to end, iterating weekly as performance data comes in.</dd>
+<dt>Outcome</dt><dd>Ongoing, data-informed improvement in audience engagement.</dd>
+</dl>
+<p class="angle"><b>Product angle</b> A live build-measure-learn loop, the same cycle a product owner runs on a feature, applied to content instead of code.</p>
+</article>
+<article class="ticket">
+<header><span class="id">HEG-05</span><h3>Web &amp; Mobile Developer</h3><span class="org">Geovani Chocolate · Dubai, UAE</span><span class="status">Shipped · Aug – Nov 2025</span></header>
+<dl>
+<dt>Scope</dt><dd>Web and mobile development for a chocolate brand based in Dubai.</dd>
+<dt>Execution</dt><dd>Developed and maintained web and mobile solutions, and tested and debugged builds across devices and browsers before release.</dd>
+<dt>Outcome</dt><dd>Delivered working web and mobile builds over a four-month engagement in the UAE market.</dd>
+</dl>
+<p class="angle"><b>Product angle</b> Working for a consumer brand in a new market showed me how much a product's look and flow shape what a customer decides to buy.</p>
+</article>
+
+<article class="ticket">
+<header><span class="id">HEG-06</span><h3>Personal Banker, Loans &amp; Credit Cards</h3><span class="org">Outsourced banking sales company · Dubai, UAE</span><span class="status">Shipped · Nov 2025 – Jan 2026</span></header>
+<dl>
+<dt>Scope</dt><dd>Advising customers on personal loans and credit cards and guiding them through the application process.</dd>
+<dt>Execution</dt><dd>Led needs-based conversations with customers to match them with the right product.</dd>
+<dt>Outcome</dt><dd>Frontline experience in retail banking sales, with direct customer contact every day.</dd>
+</dl>
+<p class="angle"><b>Product angle</b> Selling a financial product means listening before recommending. It is the same discovery skill I use today when I turn a client brief into a quotation.</p>
+</article>
+</section>
+
+<section id="approach">
+<h2>Why a developer makes a sharper product owner</h2>
+<p class="sub">I still solve the same problems, one layer up, and now with the commercial side in view.</p>
+<div class="why">
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21z"/><path d="M8 12l2 2M11 9l2 2M14 6l2 2"/></svg><h3>Realistic scoping</h3><p>Having built adaptive layouts and cross-platform features, I can tell early whether a request is a quick win or a real undertaking.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 3-6 6-6s6 2.5 6 6M15 14.5c3 0 6 2 6 5.5"/></svg><h3>Trust with engineers and designers</h3><p>I have received vague tickets. I write briefs and requirements the way I would want to receive them, which cuts back-and-forth.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><h3>Commercial awareness</h3><p>I price and pitch what we build, so I scope with revenue and client value in mind.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7l4 9M17 7l-4 9M7.5 6h9"/></svg><h3>Systems thinking</h3><p>I design workflows and tools from user scenarios to data model, so the team spends less time chasing information.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/><path d="M13 7l4 4"/></svg><h3>Prototyping</h3><p>Before committing a sprint, I can mock up or build a rough version to check an idea is worth the team's time.</p></div>
+<div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 005 5l-9 9a2.5 2.5 0 01-4-4z"/></svg><h3>Respect for technical debt</h3><p>I have inherited messy code and fixed live bugs, so I weigh "ship it now" against "we'll pay for this later" from experience.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2>What I bring to a team</h2>
+<h4 class="group">Product and business</h4>
+<ul class="tags"><li>Product ownership</li><li>Business development</li><li>User scenarios</li><li>Flow diagrams</li><li>ERD design</li><li>Market and competitor research</li><li>Client briefs and quotations</li><li>Hiring and team building</li><li>Banking sales (loans and credit cards)</li><li>Agile / Scrum</li><li>Data-informed decisions</li></ul>
+<h4 class="group">Technical</h4>
+<ul class="tags"><li>Swift (iOS)</li><li>Kotlin (Android)</li><li>Flutter</li><li>HTML / CSS / JS</li><li>PHP</li><li>Node.js</li><li>MySQL</li><li>Git / GitHub</li><li>UI/UX prototyping</li><li>QA and bug reporting</li></ul>
+</section>
+
+<section id="background" class="bg">
+<h2>Education and other experience</h2>
+<h3>Bachelor of Business Information Systems</h3>
+<p class="meta">Arab Academy for Science, Technology &amp; Maritime Transport · 2020–2025</p>
+<p>Core modules in Data Structures, Database Systems, Software Engineering, Systems Analysis &amp; Design and E-Business. Senior project on cross-platform mobile application development.</p>
+<h3>Computer Science Teaching Assistant</h3>
+<p class="meta">IGCSE Program · Jun 2019 – Nov 2021</p>
+<p>Mentored students in Python, Java and SQL and prepared training materials and assessments, the same skill that makes stakeholder explanations land.</p>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Let's talk product</h2>
+<p>Open to Product Owner and Business Development roles, remote or Cairo-based.</p>
+<ul>
+<li><a href="mailto:hussienelgammal10@gmail.com">hussienelgammal10@gmail.com</a></li>
+<li><a href="tel:+201127228934">+20 112 722 8934</a></li>
+<li><a href="https://www.linkedin.com/in/hussien-el-gammal-0a5aa9241/">linkedin.com/in/hussien-el-gammal-0a5aa9241</a></li>
+<li><a href="https://github.com/hussienelgammal">github.com/hussienelgammal</a></li>
+<li><a href="Hussien_ElGammal_CV_Updated.pdf">Download CV (PDF)</a></li>
+</ul>
+<p>Maadi, Cairo, Egypt · Last updated: December 2026</p>
+</div></footer>
+
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById('theme');
+try{var s=localStorage.getItem('heg-theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+btn.addEventListener('click',function(){
+var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+var next=dark?'light':'dark';root.setAttribute('data-theme',next);
+try{localStorage.setItem('heg-theme',next)}catch(e){}
+});
+})();
+</script>
+</body>
+</html>
